@@ -1,0 +1,16 @@
+{
+  "name": "EasyPathDev",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Packages": {
+        "$className": "Folder",
+        "EasyPath": { "$path": "default.project.json" }
+      }
+    },
+    "ServerStorage": {
+      "UnitTest": { "$path": "tests" },
+      "EasyPathExamples": { "$path": "examples" }
+    }
+  }
+}

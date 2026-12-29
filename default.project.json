@@ -1,0 +1,7 @@
+{
+  "name": "EasyPath",
+  "tree": {
+    "$path": "runtime",
+    "Shared": { "$path": "shared" }
+  }
+}
