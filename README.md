@@ -20,8 +20,10 @@ agent:MoveTo(workspace.Destination.Position)
 
 ## Install
 
-Run `rojo build default.project.json -o build/EasyPath.rbxm` and drag the file into
-`ReplicatedStorage.Packages`, or point your own Rojo project at `default.project.json`.
+Download `EasyPath.rbxm` from the
+[latest release](https://github.com/rainnliu624/EasyPath/releases/latest) and drag it into a
+`Packages` folder in `ReplicatedStorage`. With Rojo, point your project at
+`default.project.json` instead.
 `place.project.json` builds a baseplate with the library already installed.
 
 Create agents from a server Script. The model needs a
