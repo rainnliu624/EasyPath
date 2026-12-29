@@ -20,14 +20,28 @@ agent:MoveTo(workspace.Destination.Position)
 
 ## Install
 
-Download `EasyPath.rbxm` from the
-[latest release](https://github.com/rainnliu624/EasyPath/releases/latest) and drag it into a
-`Packages` folder in `ReplicatedStorage`. With Rojo, point your project at
-`default.project.json` instead.
+### Option 1: Download the model (recommended)
+
+1. Download [EasyPath.rbxm](https://github.com/rainnliu624/EasyPath/releases/latest/download/EasyPath.rbxm)
+   from the [latest release](https://github.com/rainnliu624/EasyPath/releases/latest).
+2. In Studio, add a Folder named `Packages` to `ReplicatedStorage`.
+3. Drag the file into Studio and move `EasyPath` into that folder.
+
+### Option 2: Rojo
+
+Clone this repository and point your project at `default.project.json`, or build
+the model yourself:
+
+```sh
+rojo build default.project.json -o EasyPath.rbxm
+```
+
 `place.project.json` builds a baseplate with the library already installed.
 
-Create agents from a server Script. The model needs a
-Humanoid, a HumanoidRootPart or PrimaryPart, and an unanchored root.
+### Requirements
+
+Create agents from a server Script. The model needs a Humanoid, a
+HumanoidRootPart or PrimaryPart, and an unanchored root.
 
 ## Agent
 
