@@ -101,3 +101,7 @@ library, tests and an example. Start Play, then on the server run:
 ```lua
 require(game.ServerStorage.UnitTest.RunUnitTest)()
 ```
+
+## License
+
+[MIT](LICENSE)
